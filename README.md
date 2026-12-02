@@ -27,13 +27,21 @@ I build offline-first Android apps that keep your data on your device.
 
 I make Android apps that work without an account and without a network. My two main projects are Poswal Orbit, a habit, task and note app, and Poswal Noor, an offline Islamic reference app. Both store everything on the phone.
 
-I am currently building both of them, and learning Android system internals and Kotlin 2.x.
+I am currently working on a new project, **Tonalis** — an open-source music player for Android designed as an ad-free alternative to Apple Music and Spotify, with premium features — alongside maintaining Poswal Orbit and Poswal Noor, and learning Android system internals and Kotlin 2.x.
 
 Ask me about Flutter, Dart, Kotlin, Android, SQLite, local-first design and state management.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## Projects
+
+### Tonalis
+
+An open-source music player for Android. Built as an ad-free alternative to Apple Music and Spotify, with premium features.
+
+- **Status:** Currently in active development.
+
+[Repository](https://github.com/officialtofeekposwal/tonalis) · GPL-3.0 license
 
 ### Poswal Orbit
 
