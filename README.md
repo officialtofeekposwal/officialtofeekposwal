@@ -94,13 +94,14 @@ An offline Islamic reference app for Android, written in Kotlin with Jetpack Com
 
 <img src="assets/stack.svg" alt="Eight chips: Flutter, Dart, Kotlin, Compose, Riverpod, Drift, Room and Actions (GitHub Actions). The same list is written out below." width="100%">
 
-These are the technologies that appear in the three repositories above.
+These are the technologies used across the repositories above.
 
 - **Flutter and Dart:** Poswal Orbit.
-- **Kotlin and Jetpack Compose:** Poswal Noor. Orbit's Android widget code is also Kotlin.
-- **Riverpod:** state management in Orbit.
-- **Drift and Room:** SQLite access in Orbit and Noor.
-- **GitHub Actions:** build, test and release workflows in Orbit.
+- **Kotlin and Jetpack Compose:** Tonalis and Poswal Noor. Orbit's Android widget code is also Kotlin.
+- **Media3 (ExoPlayer) and KTagLib:** audio playback, media sessions, and tag reading in Tonalis.
+- **Riverpod and Koin:** state management in Orbit and dependency injection in Tonalis.
+- **Drift and Room:** SQLite access in Orbit, Noor, and Tonalis.
+- **GitHub Actions:** build, test and release workflows in Orbit and Tonalis.
 
 <details>
 <summary>Also in these repositories</summary>
