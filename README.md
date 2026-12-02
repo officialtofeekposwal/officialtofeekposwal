@@ -21,6 +21,7 @@ I build offline-first, user-owned Android apps that keep your data on your devic
 <a href="#projects">Projects</a> ·
 <a href="#stack">Stack</a> ·
 <a href="#how-i-work">How I work</a> ·
+<a href="#activity">Activity</a> ·
 <a href="#contact">Contact</a>
 </p>
 
@@ -44,6 +45,8 @@ Ask me about Kotlin, Jetpack Compose, Media3, Flutter, Dart, SQLite (Room & Drif
 | **[Super Apple Design](https://github.com/officialtofeekposwal/super-apple-design)** | HIG skill pack for AI coding tools | Markdown, Cursor, AGENTS.md | Pre-release | MIT |
 
 ### Tonalis
+
+<a href="https://github.com/officialtofeekposwal/tonalis"><img src="assets/card-tonalis.svg" alt="Tonalis: ad-free Android music player. Illustration of an animated audio waveform inside a glowing ring." width="100%"></a>
 
 An open-source music player for Android built as an ad-free alternative to Apple Music and Spotify, with premium features.
 
@@ -97,7 +100,7 @@ A portable set of design instructions and workflows for AI coding tools such as 
 
 ## Stack
 
-<img src="assets/stack.svg" alt="Eight chips: Flutter, Dart, Kotlin, Compose, Riverpod, Drift, Room and Actions (GitHub Actions). The same list is written out below." width="100%">
+<img src="assets/stack.svg" alt="Twelve chips in three symmetric rows: Flutter, Dart, Kotlin, Compose, Media3, Riverpod, Koin, Hilt, Room, Drift, KTagLib, and Actions." width="100%">
 
 | Layer | Technologies | Used In |
 | :--- | :--- | :--- |
@@ -122,6 +125,14 @@ A portable set of design instructions and workflows for AI coding tools such as 
 - **Test the logic that matters.** Core state, schedules, streaks, and data paths are backed by automated tests and CI checks.
 - **Honest verification.** Unverified targets (such as iOS builds without a Mac) and unverified data sources are stated plainly.
 - **Calm interfaces.** Sentence-case copy, no emoji clutter in UI, and respect for reduced-motion and contrast standards.
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+## Activity
+
+<p align="center">
+<img src="profile-3d-contrib/profile-night-view.svg" alt="3D GitHub contribution graph" width="100%">
+</p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
